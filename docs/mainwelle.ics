@@ -8,24 +8,8 @@ X-WR-TIMEZONE:Europe/Berlin
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:mainwelle-2382036@mainwelle.de
-DTSTAMP:20261129T120019Z
-DTSTART;VALUE=DATE:20260901
-DTEND;VALUE=DATE:20261201
-SUMMARY:RW21 Leseherbst 2026
-LOCATION:RW21 Stadtbibliothek Volkshochschule\, Richard-Wagner-Str. 21\, 95
- 444 Bayreuth
-DESCRIPTION:Eintritt: Je nach Veranstaltung\nIn Kooperation mit der vhs und
-  der Buchhandlung Weigel. Lauschen. Lesen. Literatur genießen. Das ist da
- s Motto des RW21 Leseherbstes. Lesungen mit (Bestseller-)Autorinnen wie Ur
- sula Poznanski und Marina Neumeier\, Schreibworkshops und spannende\, lite
- rarische Vorträge – das alles gibt es nur im RW21 Stadtbibliothek Volks
- hochschule!
-URL:https://www.mainwelle.de/veranstaltung/rw21-leseherbst-2026/
-END:VEVENT
-BEGIN:VEVENT
 UID:mainwelle-2556105@mainwelle.de
-DTSTAMP:20261129T120019Z
+DTSTAMP:20261130T134811Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261206
 SUMMARY:Die Bremer Stadtmusikanten im Brandenburger Kulturstadl
@@ -39,167 +23,8 @@ URL:https://www.mainwelle.de/veranstaltung/die-bremer-stadtmusikanten-im-br
  andenburger-kulturstadl/
 END:VEVENT
 BEGIN:VEVENT
-UID:mainwelle-2571884@mainwelle.de
-DTSTAMP:20261129T120019Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261130
-SUMMARY:Adventskonzert in der Schlosskirche
-LOCATION:Schlosskirche Bayreuth
-DESCRIPTION:Eintritt: Vorverkauf: 22 Euro\, Abendkasse: 25 Euro\nFranzösis
- ch-englischer Adventsglanz Der Chor der Schlosskirche und das Junge Vokale
- nsemble laden sehr herzlich zum diesjährigen Adventskonzert am Samstag\, 
- den 28. November um 19 Uhr und am Sonntag\, den 29. November um 15 Uhr in 
- die Schlosskirche ein. In diesem Jahr erwartet das Publikum ein stimmungsv
- olles französisch-englisches Programm: Gemeinsam mit einem Streichorchest
- er\, Harfe und Orgel bringen…
-URL:https://www.mainwelle.de/veranstaltung/adventskonzert-in-der-schlosskir
- che/
-END:VEVENT
-BEGIN:VEVENT
-UID:mainwelle-2563857@mainwelle.de
-DTSTAMP:20261129T120019Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261130
-SUMMARY:Pottensteiner Winterzauber
-LOCATION:Pottenstein\, Altstadt
-DESCRIPTION:Zeit laut Veranstalter: 14:00 – 20:00\nEintritt: Eintritt fre
- i\nPottensteiner Winterzauber am ersten Adventswochenende – Historische 
- Altstadt im weihnachtlichen Flair Tourismusbüro Pottenstein Der „Potten
- steiner Winterzauber“ findet alljährlich am ersten Adventswochenende st
- att\, heuer also am Samstag\, den 28. November (von 14 Uhr bis 20 Uhr) und
-  Sonntag\, den 29. November (von 13 Uhr bis 20 Uhr) in der Hauptstraße un
- d im Bereich rund um das…
-URL:https://www.mainwelle.de/veranstaltung/pottensteiner-winterzauber-2/
-END:VEVENT
-BEGIN:VEVENT
-UID:mainwelle-2562630@mainwelle.de
-DTSTAMP:20261129T120019Z
-DTSTART:20261129T080000Z
-DTEND:20261129T110000Z
-SUMMARY:Spielzeugflohmarkt der Kita Neunkirchen am Main
-LOCATION:Neunkirchen am Main\, Wacholderrich 1
-DESCRIPTION:Zeit laut Veranstalter: 09:00 – 12:00\nEintritt: Eintritt fre
- i\nKita Neunkirchen am Main Am Sonntag\, den 29. November 2026\, findet vo
- n 9:00 bis 12:00 Uhr der Spielzeug-Flohmarkt der Kita Neunkirchen am Main 
- statt. Angeboten werden unter anderem Puppen\, Autos\, CDs\, Spiele\, Puzz
- les\, Spielmöbel\, Rennbahnen\, Bücher und Musikinstrumente. Für das le
- ibliche Wohl ist mit Kaffee- und Kuchenverkauf\, auch zum Mitnehmen\, geso
- rgt. Der Flohmarkt findet in…
-URL:https://www.mainwelle.de/veranstaltung/spielzeugflohmarkt-der-kita-neun
- kirchen-am-main/
-END:VEVENT
-BEGIN:VEVENT
-UID:mainwelle-2562456@mainwelle.de
-DTSTAMP:20261129T120019Z
-DTSTART:20261129T090000Z
-DTEND:20261129T170000Z
-SUMMARY:🚂 Modellbahnausstellung 2026 beim MEC Bayreuth e.V. 🚂
-LOCATION:Kaufland\, 2. Obergeschoss\, Weiherstraße 27\, 95448 Bayreuth
-DESCRIPTION:Zeit laut Veranstalter: 10:00 – 18:00\nEintritt: Ab 16 Jahren
- : 5\,00 € - Bis 16 Jahre: 2\,50 € - Bis 6 Jahre: Eintritt frei\nMEC Ba
- yreuth Es ist wieder soweit! Der Modell-Eisenbahn-Club Bayreuth e.V. öffn
- et auch 2026 wieder seine Türen und lädt euch herzlich zu unserer Modell
- bahnausstellung ein. An drei Sonntagen habt ihr die Möglichkeit\, unsere 
- Vereinsräume zu besuchen\, unsere Modellbahnanlagen in verschiedenen Spur
- weiten zu entdecken und einen Blick auf unsere aktuellen Projekte zu werfe
- n. 🆕 2026 gibt es…
-URL:https://www.mainwelle.de/veranstaltung/%f0%9f%9a%82-modellbahnausstellu
- ng-2026-beim-mec-bayreuth-e-v-%f0%9f%9a%82/
-END:VEVENT
-BEGIN:VEVENT
-UID:mainwelle-2557635@mainwelle.de
-DTSTAMP:20261129T120019Z
-DTSTART:20261129T103000Z
-DTEND:20261129T170000Z
-SUMMARY:Lainecker Adventsmarkt
-LOCATION:Laineck\, St.-Nepomuk-Platz
-DESCRIPTION:Zeit laut Veranstalter: 11:30 – 18:00\nEintritt: Eintritt fre
- i
-URL:https://www.mainwelle.de/veranstaltung/lainecker-adventsmarkt/
-END:VEVENT
-BEGIN:VEVENT
-UID:mainwelle-2482890@mainwelle.de
-DTSTAMP:20261129T120019Z
-DTSTART:20261129T120000Z
-DTEND:20261129T140000Z
-SUMMARY:Ski- und Outdoorflohmarkt im ZENTRUM
-LOCATION:DAS ZENTRUM\, Äußere Badstr. 7A
-DESCRIPTION:Zeit laut Veranstalter: 13:00 – 15:00\nEintritt: Eintritt fre
- i\nVerkauft werden: (nur Barzahlung möglich) SPORTARTIKEL ALLER ART: Fahr
- räder\, Fußballschuhe\, Inliner\, Kanubedarf\, usw. WINTERSPORTARTIKEL: 
- Ski\, Snowboards\, Schlittschuhe\, Schlitten\, usw. OUTDOOR- UND SKIBEKLEI
- DUNG ARTIKEL RUND UMS WANDERN\, BERGSTEIGEN UND KLETTERN für Jung und Alt
-  Naturfreunde Bayreuth Verkäufer benötigen eine Verkäufernummer. Weiter
- e infos unter https://www.naturfreunde-bayreuth.de/flohmarkt…
-URL:https://www.mainwelle.de/veranstaltung/ski-und-outdoorflohmarkt-im-zent
- rum/
-END:VEVENT
-BEGIN:VEVENT
-UID:mainwelle-2564619@mainwelle.de
-DTSTAMP:20261129T120019Z
-DTSTART:20261129T123000Z
-DTEND:20261129T200000Z
-SUMMARY:Weihnachtsmarkt am Schloss Unteraufseß
-LOCATION:Schloss Unteraufseß\, Aufseß
-DESCRIPTION:Zeit laut Veranstalter: 13:30 Uhr – 21:00\nEintritt: Eintritt
-  frei\nWeihnachtsmarkt im Schloss Unteraufseß mit dem Christkind und dem 
- Posaunenchor. Handwerkskunst\, Gebastelten und regionale Produkte\, Kinder
- programm in der Schlosskirche\, Schlossführungen\, Advendssingengen in de
- r Schlosskirche Für das leibliche Wohl ist bestens gesorgt.
-URL:https://www.mainwelle.de/veranstaltung/weihnachtsmarkt-am-schloss-unter
- aufsess/
-END:VEVENT
-BEGIN:VEVENT
-UID:mainwelle-2544681@mainwelle.de
-DTSTAMP:20261129T120019Z
-DTSTART:20261129T130000Z
-DTEND:20261129T180000Z
-SUMMARY:Weihnachten in der Scherzenmühle
-LOCATION:Freilichtmuseum Scherzenmühle\, In der Au 9\, Weidenberg
-DESCRIPTION:Zeit laut Veranstalter: 14 – 19\nEintritt: Über eine Spende 
- freut sich der FGV\nprivat…
-URL:https://www.mainwelle.de/veranstaltung/weihnachten-in-der-scherzenmuehl
- e/
-END:VEVENT
-BEGIN:VEVENT
-UID:mainwelle-2543727@mainwelle.de
-DTSTAMP:20261129T120019Z
-DTSTART:20261129T130000Z
-DTEND:20261129T190000Z
-SUMMARY:Wintertraum im Brauereibiergarten Schlammersdorf
-LOCATION:Brauereibiergarten Püttner\, Schlossweg 1\, 95519 Schlammersdorf
-DESCRIPTION:Zeit laut Veranstalter: 14.00 – 20.00\nEintritt: EINTRITT FRE
- I\nprivat…
-URL:https://www.mainwelle.de/veranstaltung/wintertraum-im-brauereibiergarte
- n-schlammersdorf/
-END:VEVENT
-BEGIN:VEVENT
-UID:mainwelle-2566536@mainwelle.de
-DTSTAMP:20261129T120019Z
-DTSTART:20261129T140000Z
-DTEND:20261129T150000Z
-SUMMARY:Musik und Texte zum Advent in Weidenberg
-LOCATION:St. Michael am Gurtstein\, Weidenberg
-DESCRIPTION:Zeit laut Veranstalter: 15:00 – 16:00\nEintritt: "Eintritt fr
- ei"\nprivat…
-URL:https://www.mainwelle.de/veranstaltung/musik-und-texte-zum-advent-in-we
- idenberg/
-END:VEVENT
-BEGIN:VEVENT
-UID:mainwelle-2563908@mainwelle.de
-DTSTAMP:20261129T120019Z
-DTSTART:20261129T150000Z
-DTEND:20261129T210000Z
-SUMMARY:Benefizkonzert in der Hedwigskirche in Bayreuth
-LOCATION:St. Hedwig Bayreuth\, Schwindstraße 14a\, 95447 Bayreuth
-DESCRIPTION:Zeit laut Veranstalter: 16:00 – 22:00\nEintritt: Eintritt fre
- i - Spenden erbeten\nSängergruppe Bayreuth…
-URL:https://www.mainwelle.de/veranstaltung/benefizkonzert-in-der-hedwigskir
- che-in-bayreuth/
-END:VEVENT
-BEGIN:VEVENT
 UID:mainwelle-2532795@mainwelle.de
-DTSTAMP:20261129T120019Z
+DTSTAMP:20261130T134811Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261205
 SUMMARY:Donndorfer-Siedler-Winterdorf
@@ -214,7 +39,7 @@ URL:https://www.mainwelle.de/veranstaltung/donndorfer-siedler-winterdorf-2/
 END:VEVENT
 BEGIN:VEVENT
 UID:mainwelle-2563878@mainwelle.de
-DTSTAMP:20261129T120019Z
+DTSTAMP:20261130T134811Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261207
 SUMMARY:Advent im Gassenviertel in Bayreuth
@@ -231,7 +56,7 @@ URL:https://www.mainwelle.de/veranstaltung/advent-im-gassenviertel-in-bayre
 END:VEVENT
 BEGIN:VEVENT
 UID:mainwelle-2484165@mainwelle.de
-DTSTAMP:20261129T120019Z
+DTSTAMP:20261130T134811Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261207
 SUMMARY:Weihnachts-Töpfermarkt Schloss Thurnau
@@ -249,7 +74,7 @@ URL:https://www.mainwelle.de/veranstaltung/weihnachts-toepfermarkt-schloss-
 END:VEVENT
 BEGIN:VEVENT
 UID:mainwelle-2525025@mainwelle.de
-DTSTAMP:20261129T120019Z
+DTSTAMP:20261130T134811Z
 DTSTART:20261204T180000Z
 DTEND:20261204T200000Z
 SUMMARY:Nacht der Hoffnung in Nankendorf
@@ -263,7 +88,7 @@ URL:https://www.mainwelle.de/veranstaltung/nacht-der-hoffnung-in-nankendorf
 END:VEVENT
 BEGIN:VEVENT
 UID:mainwelle-2560905@mainwelle.de
-DTSTAMP:20261129T120019Z
+DTSTAMP:20261130T134811Z
 DTSTART:20261204T190000Z
 DTEND:20261204T203000Z
 SUMMARY:Advent mit Rilke in der Bayreuther Stadtkirche
@@ -278,7 +103,7 @@ URL:https://www.mainwelle.de/veranstaltung/advent-mit-rilke-in-der-bayreuth
 END:VEVENT
 BEGIN:VEVENT
 UID:mainwelle-2555220@mainwelle.de
-DTSTAMP:20261129T120019Z
+DTSTAMP:20261130T134811Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261207
 SUMMARY:Adventsmarkt in Cottenbach
@@ -293,8 +118,37 @@ DESCRIPTION:Zeit laut Veranstalter: 14 Uhr – 16 Uhr\nEintritt: Eintritt f
 URL:https://www.mainwelle.de/veranstaltung/adventsmarkt-in-cottenbach/
 END:VEVENT
 BEGIN:VEVENT
+UID:mainwelle-2575469@mainwelle.de
+DTSTAMP:20261130T134811Z
+DTSTART:20261205T090000Z
+DTEND:20261205T160000Z
+SUMMARY:Deko Antik Trödel Flohmarkt
+LOCATION:Sandsteinhaus Bindlach\, Rathausplatz 2\, 95463 Bindlach
+DESCRIPTION:Zeit laut Veranstalter: 10 – 17\nEintritt: Eintritt frei\nEuc
+ h erwartet ‚Zurück in die Vergangenheit‘ auf 2 Etagen. Urig\, liebevo
+ ll eingerichtet\, einzigartig. Kommt vorbei und staunt 😉…
+URL:https://www.mainwelle.de/veranstaltung/deko-antik-troedel-flohmarkt/
+END:VEVENT
+BEGIN:VEVENT
+UID:mainwelle-2575127@mainwelle.de
+DTSTAMP:20261130T134811Z
+DTSTART:20261205T100000Z
+DTEND:20261205T140000Z
+SUMMARY:Typisierung für Lennard in Bayreuth
+LOCATION:Bayreuth\, Bürgerspital\, Maximilianstraße. 64
+DESCRIPTION:Zeit laut Veranstalter: 11:00 – 15:00\nEintritt: Eintritt fre
+ i\nLennards Immunsystem funktioniert nicht richtig – nur eine passende S
+ tammzellspende kann sein Leben retten. Noch immer findet nicht jeder Patie
+ nt rechtzeitig einen passenden Spender. Wer gesund und zwischen 17 und 55 
+ Jahren alt ist\, kann sich als Stammzellspender:in registrieren. Die Regis
+ trierung geht einfach und schnell: Nach dem Ausfüllen einer Einwilligungs
+ erklärung führst du einen Wangenschleimhautabstrich mittels…
+URL:https://www.mainwelle.de/veranstaltung/typisierung-fuer-lennard-in-bayr
+ euth/
+END:VEVENT
+BEGIN:VEVENT
 UID:mainwelle-2524416@mainwelle.de
-DTSTAMP:20261129T120019Z
+DTSTAMP:20261130T134811Z
 DTSTART:20261205T130000Z
 DTEND:20261205T230000Z
 SUMMARY:Winterglühen mit Christbaumverkauf in Pottenstein
@@ -309,7 +163,7 @@ URL:https://www.mainwelle.de/veranstaltung/wintergluehen-mit-christbaumverk
 END:VEVENT
 BEGIN:VEVENT
 UID:mainwelle-2526324@mainwelle.de
-DTSTAMP:20261129T120019Z
+DTSTAMP:20261130T134811Z
 DTSTART:20261205T140000Z
 DTEND:20261205T190000Z
 SUMMARY:Nikolauszauber beim SV Röhrenhof
@@ -327,8 +181,21 @@ URL:https://www.mainwelle.de/veranstaltung/nikolauszauber-beim-sv-roehrenho
  f/
 END:VEVENT
 BEGIN:VEVENT
+UID:mainwelle-2577404@mainwelle.de
+DTSTAMP:20261130T134811Z
+DTSTART:20261205T160000Z
+DTEND:20261205T180000Z
+SUMMARY:Konzert des Spatzen - und Kinderchors
+LOCATION:Stadtkirche Bayreuth\, Kirchplatz 1\, 95444 Bayreuth
+DESCRIPTION:Zeit laut Veranstalter: 17:00\nHerzliche Einladung zum Konzert 
+ des Spatzen – und Kinderchors der evangelischen Hochschule für evangeli
+ sche Kirchenmusik in Bayreuth.
+URL:https://www.mainwelle.de/veranstaltung/konzert-des-spatzen-und-kinderch
+ ors/
+END:VEVENT
+BEGIN:VEVENT
 UID:mainwelle-2475228@mainwelle.de
-DTSTAMP:20261129T120019Z
+DTSTAMP:20261130T134811Z
 DTSTART:20261205T180000Z
 DTEND:20261205T200000Z
 SUMMARY:Katizi Music Weihnachtskonzert
@@ -342,7 +209,7 @@ URL:https://www.mainwelle.de/veranstaltung/katizi-music-weihnachtskonzert/
 END:VEVENT
 BEGIN:VEVENT
 UID:mainwelle-2562459@mainwelle.de
-DTSTAMP:20261129T120019Z
+DTSTAMP:20261130T134811Z
 DTSTART:20261206T090000Z
 DTEND:20261206T170000Z
 SUMMARY:🚂 Modellbahnausstellung 2026 beim MEC Bayreuth e.V. 🚂
@@ -360,7 +227,7 @@ URL:https://www.mainwelle.de/veranstaltung/%f0%9f%9a%82-modellbahnausstellu
 END:VEVENT
 BEGIN:VEVENT
 UID:mainwelle-2556690@mainwelle.de
-DTSTAMP:20261129T120019Z
+DTSTAMP:20261130T134811Z
 DTSTART:20261206T100000Z
 DTEND:20261206T180000Z
 SUMMARY:Bischofsgrüner Weihnachtsmarkt
@@ -372,7 +239,7 @@ URL:https://www.mainwelle.de/veranstaltung/bischofsgruener-weihnachtsmarkt/
 END:VEVENT
 BEGIN:VEVENT
 UID:mainwelle-2540115@mainwelle.de
-DTSTAMP:20261129T120019Z
+DTSTAMP:20261130T134811Z
 DTSTART:20261206T123000Z
 DTEND:20261206T163000Z
 SUMMARY:Mistelbacher Weihnachtsmarkt
@@ -389,7 +256,7 @@ URL:https://www.mainwelle.de/veranstaltung/mistelbacher-weihnachtsmarkt/
 END:VEVENT
 BEGIN:VEVENT
 UID:mainwelle-2542884@mainwelle.de
-DTSTAMP:20261129T120019Z
+DTSTAMP:20261130T134811Z
 DTSTART:20261206T130000Z
 DTEND:20261206T160000Z
 SUMMARY:Adventsflohmarkt im Tierheim Bayreuth
@@ -407,7 +274,7 @@ URL:https://www.mainwelle.de/veranstaltung/adventsflohmarkt-im-tierheim-bay
 END:VEVENT
 BEGIN:VEVENT
 UID:mainwelle-2544684@mainwelle.de
-DTSTAMP:20261129T120019Z
+DTSTAMP:20261130T134811Z
 DTSTART:20261206T130000Z
 DTEND:20261206T160000Z
 SUMMARY:Der Nikolaus kommt in die Scherzenmühle
@@ -419,7 +286,7 @@ URL:https://www.mainwelle.de/veranstaltung/der-nikolaus-kommt-in-die-scherz
 END:VEVENT
 BEGIN:VEVENT
 UID:mainwelle-2526492@mainwelle.de
-DTSTAMP:20261129T120019Z
+DTSTAMP:20261130T134811Z
 DTSTART:20261206T140000Z
 DTEND:20261206T160000Z
 SUMMARY:"Oh Hohli Nait!" - Weihnachtskomödie im Kunstmuseum
@@ -430,8 +297,24 @@ URL:https://www.mainwelle.de/veranstaltung/oh-hohli-nait-weihnachtskomoedie
  -im-kunstmuseum/
 END:VEVENT
 BEGIN:VEVENT
+UID:mainwelle-2577365@mainwelle.de
+DTSTAMP:20261130T134811Z
+DTSTART:20261206T160000Z
+DTEND:20261206T180000Z
+SUMMARY:Nikolaus am Menzelplatz
+LOCATION:Menzelplatz\, 95447 Bayreuth
+DESCRIPTION:Zeit laut Veranstalter: 17:00\nEintritt: Eintritt frei\n… und
+  alle Kinder (und natürlich auch deren Eltern\, Omas\, Opas\, Patentanten
+  und Patenonkel und alle Anverwandten) sind herzlich eingeladen! Gemeinsam
+  erwarten wir mit heißem Punsch und Weihnachtsliedern den Nikolaus\, der 
+ kurz vor 17.30 Uhr– auch diesmal wieder mit einer ganz besonderen „Kut
+ sche“ – am Menzelplatz halt macht und ganz bestimmt für alle Kinder e
+ ine…
+URL:https://www.mainwelle.de/veranstaltung/nikolaus-am-menzelplatz/
+END:VEVENT
+BEGIN:VEVENT
 UID:mainwelle-2500218@mainwelle.de
-DTSTAMP:20261129T120019Z
+DTSTAMP:20261130T134811Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261213
 SUMMARY:Donndorfer-Siedler-Winterdorf
@@ -446,7 +329,7 @@ URL:https://www.mainwelle.de/veranstaltung/donndorfer-siedler-winterdorf/
 END:VEVENT
 BEGIN:VEVENT
 UID:mainwelle-2558775@mainwelle.de
-DTSTAMP:20261129T120019Z
+DTSTAMP:20261130T134811Z
 DTSTART:20261211T170000Z
 DTEND:20261211T190000Z
 SUMMARY:Bayreuther Winterdorf – Mainwelle Party im Dorf
@@ -462,7 +345,7 @@ URL:https://www.mainwelle.de/veranstaltung/bayreuther-winterdorf-mainwelle-
 END:VEVENT
 BEGIN:VEVENT
 UID:mainwelle-2473965@mainwelle.de
-DTSTAMP:20261129T120019Z
+DTSTAMP:20261130T134811Z
 DTSTART:20261213T150000Z
 DTEND:20261213T163000Z
 SUMMARY:Nemmersdorfer Weihnacht
@@ -479,7 +362,7 @@ URL:https://www.mainwelle.de/veranstaltung/nemmersdorfer-weihnacht/
 END:VEVENT
 BEGIN:VEVENT
 UID:mainwelle-2566533@mainwelle.de
-DTSTAMP:20261129T120019Z
+DTSTAMP:20261130T134811Z
 DTSTART:20261213T160000Z
 DTEND:20261213T180000Z
 SUMMARY:Weihnachtskonzert in Gesees
@@ -495,7 +378,7 @@ URL:https://www.mainwelle.de/veranstaltung/weihnachtskonzert-in-gesees/
 END:VEVENT
 BEGIN:VEVENT
 UID:mainwelle-2560365@mainwelle.de
-DTSTAMP:20261129T120019Z
+DTSTAMP:20261130T134811Z
 DTSTART:20261217T183000Z
 DTEND:20261217T210000Z
 SUMMARY:Semino Rossi - Feliz Navidad Tour 2026
@@ -513,7 +396,7 @@ URL:https://www.mainwelle.de/veranstaltung/semino-rossi-feliz-navidad-tour-
 END:VEVENT
 BEGIN:VEVENT
 UID:mainwelle-2557974@mainwelle.de
-DTSTAMP:20261129T120019Z
+DTSTAMP:20261130T134811Z
 DTSTART:20261218T164500Z
 DTEND:20261218T183000Z
 SUMMARY:Weihnachtsabend mit We ❤️ Music
@@ -527,7 +410,7 @@ URL:https://www.mainwelle.de/veranstaltung/weihnachtsabend-mit-we-%e2%9d%a4
 END:VEVENT
 BEGIN:VEVENT
 UID:mainwelle-2509371@mainwelle.de
-DTSTAMP:20261129T120019Z
+DTSTAMP:20261130T134811Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261221
 SUMMARY:Last-Minute Geschenk- und Weihnachtsmarkt im Gutshof Mengersdorf
@@ -544,7 +427,7 @@ URL:https://www.mainwelle.de/veranstaltung/last-minute-geschenk-und-weihnac
 END:VEVENT
 BEGIN:VEVENT
 UID:mainwelle-2560770@mainwelle.de
-DTSTAMP:20261129T120019Z
+DTSTAMP:20261130T134811Z
 DTSTART:20261219T193000Z
 DTEND:20261219T223000Z
 SUMMARY:Live Musik mit "Play again Sam" in Gößweinstein
@@ -558,7 +441,7 @@ URL:https://www.mainwelle.de/veranstaltung/live-musik-mit-play-again-sam-in
 END:VEVENT
 BEGIN:VEVENT
 UID:mainwelle-2517498@mainwelle.de
-DTSTAMP:20261129T120019Z
+DTSTAMP:20261130T134811Z
 DTSTART:20270116T090000Z
 DTEND:20270116T110000Z
 SUMMARY:Infotag am GGSD Bildunszentrum Bayreuth
@@ -573,8 +456,20 @@ DESCRIPTION:Zeit laut Veranstalter: 10:00 – 12:00\nEintritt: Eintritt fre
 URL:https://www.mainwelle.de/veranstaltung/__trashed-29/
 END:VEVENT
 BEGIN:VEVENT
+UID:mainwelle-2574443@mainwelle.de
+DTSTAMP:20261130T134811Z
+DTSTART:20270117T090000Z
+DTEND:20270117T110000Z
+SUMMARY:Ganzjahresbasar St. Franziskus Kindergarten Pegnitz
+LOCATION:St. Franziskus Kindergarten\, Am Arzberg 75\, 91257 Pegnitz
+DESCRIPTION:Zeit laut Veranstalter: 10:00 – 12:00\nEintritt: Eintritt fre
+ i
+URL:https://www.mainwelle.de/veranstaltung/ganzjahresbasar-st-franziskus-ki
+ ndergarten-pegnitz/
+END:VEVENT
+BEGIN:VEVENT
 UID:mainwelle-2510307@mainwelle.de
-DTSTAMP:20261129T120019Z
+DTSTAMP:20261130T134811Z
 DTSTART:20270123T083000Z
 DTEND:20270123T110000Z
 SUMMARY:Kinderbasar Kindergarten Heilig Geist
@@ -586,7 +481,7 @@ URL:https://www.mainwelle.de/veranstaltung/kinderbasar-kindergarten-heilig-
 END:VEVENT
 BEGIN:VEVENT
 UID:mainwelle-2533134@mainwelle.de
-DTSTAMP:20261129T120019Z
+DTSTAMP:20261130T134811Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270207
 SUMMARY:Theater des TSV Glashütten: "Modenschau im Ochsenstall"
@@ -600,7 +495,7 @@ URL:https://www.mainwelle.de/veranstaltung/theater-des-tsv-glashuetten-mode
 END:VEVENT
 BEGIN:VEVENT
 UID:mainwelle-2517501@mainwelle.de
-DTSTAMP:20261129T120019Z
+DTSTAMP:20261130T134811Z
 DTSTART:20270220T090000Z
 DTEND:20270220T120000Z
 SUMMARY:Tag der offenen Tür GGSD Bayreuth
@@ -617,7 +512,7 @@ URL:https://www.mainwelle.de/veranstaltung/tag-der-offenen-tuer-ggsd-bayreu
 END:VEVENT
 BEGIN:VEVENT
 UID:mainwelle-2517534@mainwelle.de
-DTSTAMP:20261129T120019Z
+DTSTAMP:20261130T134811Z
 DTSTART:20270424T080000Z
 DTEND:20270424T100000Z
 SUMMARY:Infotag am GGSD Bildunszentrum Bayreuth
