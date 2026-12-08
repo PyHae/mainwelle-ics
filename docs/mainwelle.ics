@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:mainwelle-2585762@mainwelle.de
-DTSTAMP:20261207T133519Z
+DTSTAMP:20261208T143124Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261214
 SUMMARY:Klumpertaler Winterdorf
@@ -25,7 +25,7 @@ URL:https://www.mainwelle.de/veranstaltung/klumpertaler-winterdorf-oeffnet-
 END:VEVENT
 BEGIN:VEVENT
 UID:mainwelle-2589386@mainwelle.de
-DTSTAMP:20261207T133519Z
+DTSTAMP:20261208T143124Z
 DTSTART:20261210T150000Z
 DTEND:20261210T170000Z
 SUMMARY:Adventsfenster in Creußen
@@ -35,7 +35,7 @@ URL:https://www.mainwelle.de/veranstaltung/adventsfenster-in-creussen/
 END:VEVENT
 BEGIN:VEVENT
 UID:mainwelle-2500218@mainwelle.de
-DTSTAMP:20261207T133519Z
+DTSTAMP:20261208T143124Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261213
 SUMMARY:Donndorfer-Siedler-Winterdorf
@@ -50,7 +50,7 @@ URL:https://www.mainwelle.de/veranstaltung/donndorfer-siedler-winterdorf/
 END:VEVENT
 BEGIN:VEVENT
 UID:mainwelle-2589464@mainwelle.de
-DTSTAMP:20261207T133519Z
+DTSTAMP:20261208T143124Z
 DTSTART:20261211T170000Z
 DTEND:20261211T210000Z
 SUMMARY:After-Work-Party in Creußen
@@ -66,7 +66,7 @@ URL:https://www.mainwelle.de/veranstaltung/after-work-party-in-creussen/
 END:VEVENT
 BEGIN:VEVENT
 UID:mainwelle-2558775@mainwelle.de
-DTSTAMP:20261207T133519Z
+DTSTAMP:20261208T143124Z
 DTSTART:20261211T170000Z
 DTEND:20261211T190000Z
 SUMMARY:Bayreuther Winterdorf – Mainwelle Party im Dorf
@@ -81,8 +81,20 @@ URL:https://www.mainwelle.de/veranstaltung/bayreuther-winterdorf-mainwelle-
  party-im-dorf/
 END:VEVENT
 BEGIN:VEVENT
+UID:mainwelle-2591852@mainwelle.de
+DTSTAMP:20261208T143124Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261214
+SUMMARY:Romantischer Weihnachtsmarkt Bad Weißenstadt
+LOCATION:Kurpark Bad Weißenstadt\, Bayreuther Straße
+DESCRIPTION:Eintritt: Eintritt frei\nEin wunderschöner Weihnachtsmarkt mit
+  viel Lichterglanz im schönen Kurpark am See.
+URL:https://www.mainwelle.de/veranstaltung/romantischer-weihnachtsmarkt-bad
+ -weissenstadt/
+END:VEVENT
+BEGIN:VEVENT
 UID:mainwelle-2590400@mainwelle.de
-DTSTAMP:20261207T133519Z
+DTSTAMP:20261208T143124Z
 DTSTART:20261212T090000Z
 DTEND:20261212T150000Z
 SUMMARY:Vinyl und Glühwein in Fichtelberg
@@ -92,8 +104,25 @@ URL:https://www.mainwelle.de/veranstaltung/vinyl-und-gluehwein-in-fichtelbe
  rg/
 END:VEVENT
 BEGIN:VEVENT
+UID:mainwelle-2592008@mainwelle.de
+DTSTAMP:20261208T143124Z
+DTSTART:20261212T130000Z
+DTEND:20261212T160000Z
+SUMMARY:Adventswerkstatt in der Lutherkirche
+LOCATION:Lutherkirche Bayreuth\, Bodenseering 95\, 95445 Bayreuth
+DESCRIPTION:Zeit laut Veranstalter: 14:00 – 17:00\nEintritt: Eintritt fre
+ i - Spenden erbeten\nGemeinsam mit den Naturdetektiven der NABU-Jugend lä
+ dt die Lutherkirche zu einem kreativen Nachmittag voller vorweihnachtliche
+ r Ideen ein. An zahlreichen Bastelständen können Kerzen gezogen\, Engel 
+ und Sterne gestaltet und viele weitere schöne Dinge für die Advents- und
+  Weihnachtszeit hergestellt werden. Ob Groß oder Klein\, hier findet jede
+ r etwas zum Mitmachen und Ausprobieren. Dazu gibt es Kinderpunsch…
+URL:https://www.mainwelle.de/veranstaltung/adventswerkstatt-in-der-lutherki
+ rche/
+END:VEVENT
+BEGIN:VEVENT
 UID:mainwelle-2582726@mainwelle.de
-DTSTAMP:20261207T133519Z
+DTSTAMP:20261208T143124Z
 DTSTART:20261212T150000Z
 DTEND:20261212T210000Z
 SUMMARY:Advent auf dem Herzogkeller
@@ -104,7 +133,7 @@ URL:https://www.mainwelle.de/veranstaltung/advent-auf-dem-herzogkeller-2/
 END:VEVENT
 BEGIN:VEVENT
 UID:mainwelle-2590586@mainwelle.de
-DTSTAMP:20261207T133519Z
+DTSTAMP:20261208T143124Z
 DTSTART:20261213T130000Z
 DTEND:20261213T150000Z
 SUMMARY:Adventstreff in Engelmannsreuth
@@ -113,8 +142,24 @@ DESCRIPTION:Zeit laut Veranstalter: 14:00
 URL:https://www.mainwelle.de/veranstaltung/adventstreff-in-engelmannsreuth/
 END:VEVENT
 BEGIN:VEVENT
+UID:mainwelle-2592392@mainwelle.de
+DTSTAMP:20261208T143124Z
+DTSTART:20261213T130000Z
+DTEND:20261213T160000Z
+SUMMARY:Gemeinschaftsklettern der NaturFreunde Bayreuth
+LOCATION:Turnhalle Graf-Münster-Gymnasium\, Schützenpl. 12\, 95444 Bayreu
+ th
+DESCRIPTION:Zeit laut Veranstalter: 14:00 – 17:00\nEintritt: Teilnahme ko
+ stenlos\, Spenden erbeten\nAnfänger\, aber auch geübte Kletterer sind hi
+ er sehr herzlich willkommen. Material kann ausgeliehen werden\, Trainer un
+ d erfahrene Kletterer der NaturFreunde Bayreuth sind zur Unterstützung vo
+ r Ort.
+URL:https://www.mainwelle.de/veranstaltung/gemeinschaftsklettern-der-naturf
+ reunde-bayreuth/
+END:VEVENT
+BEGIN:VEVENT
 UID:mainwelle-2473965@mainwelle.de
-DTSTAMP:20261207T133519Z
+DTSTAMP:20261208T143124Z
 DTSTART:20261213T150000Z
 DTEND:20261213T163000Z
 SUMMARY:Nemmersdorfer Weihnacht
@@ -131,7 +176,7 @@ URL:https://www.mainwelle.de/veranstaltung/nemmersdorfer-weihnacht/
 END:VEVENT
 BEGIN:VEVENT
 UID:mainwelle-2566533@mainwelle.de
-DTSTAMP:20261207T133519Z
+DTSTAMP:20261208T143124Z
 DTSTART:20261213T160000Z
 DTEND:20261213T180000Z
 SUMMARY:Weihnachtskonzert in Gesees
@@ -147,7 +192,7 @@ URL:https://www.mainwelle.de/veranstaltung/weihnachtskonzert-in-gesees/
 END:VEVENT
 BEGIN:VEVENT
 UID:mainwelle-2580305@mainwelle.de
-DTSTAMP:20261207T133519Z
+DTSTAMP:20261208T143124Z
 DTSTART:20261213T170000Z
 DTEND:20261213T190000Z
 SUMMARY:Weihnachtskonzert in Kirchahorn
@@ -163,7 +208,7 @@ URL:https://www.mainwelle.de/veranstaltung/weihnachtskonzert-in-kirchahorn/
 END:VEVENT
 BEGIN:VEVENT
 UID:mainwelle-2570702@mainwelle.de
-DTSTAMP:20261207T133519Z
+DTSTAMP:20261208T143124Z
 DTSTART:20261217T180000Z
 DTEND:20261217T200000Z
 SUMMARY:Weihnachtskonzert "TannenZauber" in St. Georgen
@@ -180,7 +225,7 @@ URL:https://www.mainwelle.de/veranstaltung/weihnachtskonzert-tannenzauber-i
 END:VEVENT
 BEGIN:VEVENT
 UID:mainwelle-2560365@mainwelle.de
-DTSTAMP:20261207T133519Z
+DTSTAMP:20261208T143124Z
 DTSTART:20261217T183000Z
 DTEND:20261217T210000Z
 SUMMARY:Semino Rossi - Feliz Navidad Tour 2026
@@ -198,7 +243,7 @@ URL:https://www.mainwelle.de/veranstaltung/semino-rossi-feliz-navidad-tour-
 END:VEVENT
 BEGIN:VEVENT
 UID:mainwelle-2557974@mainwelle.de
-DTSTAMP:20261207T133519Z
+DTSTAMP:20261208T143124Z
 DTSTART:20261218T164500Z
 DTEND:20261218T183000Z
 SUMMARY:Weihnachtsabend mit We ❤️ Music
@@ -212,7 +257,7 @@ URL:https://www.mainwelle.de/veranstaltung/weihnachtsabend-mit-we-%e2%9d%a4
 END:VEVENT
 BEGIN:VEVENT
 UID:mainwelle-2509371@mainwelle.de
-DTSTAMP:20261207T133519Z
+DTSTAMP:20261208T143124Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261221
 SUMMARY:Last-Minute Geschenk- und Weihnachtsmarkt im Gutshof Mengersdorf
@@ -229,7 +274,7 @@ URL:https://www.mainwelle.de/veranstaltung/last-minute-geschenk-und-weihnac
 END:VEVENT
 BEGIN:VEVENT
 UID:mainwelle-2582729@mainwelle.de
-DTSTAMP:20261207T133519Z
+DTSTAMP:20261208T143124Z
 DTSTART:20261219T150000Z
 DTEND:20261219T210000Z
 SUMMARY:Advent auf dem Herzogkeller
@@ -240,7 +285,7 @@ URL:https://www.mainwelle.de/veranstaltung/advent-auf-dem-herzogkeller-3/
 END:VEVENT
 BEGIN:VEVENT
 UID:mainwelle-2580752@mainwelle.de
-DTSTAMP:20261207T133519Z
+DTSTAMP:20261208T143124Z
 DTSTART:20261219T160000Z
 DTEND:20261219T200000Z
 SUMMARY:Wintersonnwendfeuer in der Scherzenmühle
@@ -252,7 +297,7 @@ URL:https://www.mainwelle.de/veranstaltung/wintersonnwendfeuer-in-der-scher
 END:VEVENT
 BEGIN:VEVENT
 UID:mainwelle-2560770@mainwelle.de
-DTSTAMP:20261207T133519Z
+DTSTAMP:20261208T143124Z
 DTSTART:20261219T193000Z
 DTEND:20261219T223000Z
 SUMMARY:Live Musik mit "Play again Sam" in Gößweinstein
@@ -266,7 +311,7 @@ URL:https://www.mainwelle.de/veranstaltung/live-musik-mit-play-again-sam-in
 END:VEVENT
 BEGIN:VEVENT
 UID:mainwelle-2589374@mainwelle.de
-DTSTAMP:20261207T133519Z
+DTSTAMP:20261208T143124Z
 DTSTART:20261227T180000Z
 DTEND:20261227T200000Z
 SUMMARY:Konzert zum Jahresausklang mit Hannes Wölfel
@@ -281,7 +326,7 @@ URL:https://www.mainwelle.de/veranstaltung/konzert-zum-jahresausklang-mit-h
 END:VEVENT
 BEGIN:VEVENT
 UID:mainwelle-2582933@mainwelle.de
-DTSTAMP:20261207T133519Z
+DTSTAMP:20261208T143124Z
 DTSTART:20270105T160000Z
 DTEND:20270105T230000Z
 SUMMARY:Stärk antrinken Bad Berneck
@@ -293,7 +338,7 @@ URL:https://www.mainwelle.de/veranstaltung/staerk-antrinken-bad-berneck/
 END:VEVENT
 BEGIN:VEVENT
 UID:mainwelle-2517498@mainwelle.de
-DTSTAMP:20261207T133519Z
+DTSTAMP:20261208T143124Z
 DTSTART:20270116T090000Z
 DTEND:20270116T110000Z
 SUMMARY:Infotag am GGSD Bildunszentrum Bayreuth
@@ -309,7 +354,7 @@ URL:https://www.mainwelle.de/veranstaltung/__trashed-29/
 END:VEVENT
 BEGIN:VEVENT
 UID:mainwelle-2574443@mainwelle.de
-DTSTAMP:20261207T133519Z
+DTSTAMP:20261208T143124Z
 DTSTART:20270117T090000Z
 DTEND:20270117T110000Z
 SUMMARY:Ganzjahresbasar St. Franziskus Kindergarten Pegnitz
@@ -321,7 +366,7 @@ URL:https://www.mainwelle.de/veranstaltung/ganzjahresbasar-st-franziskus-ki
 END:VEVENT
 BEGIN:VEVENT
 UID:mainwelle-2510307@mainwelle.de
-DTSTAMP:20261207T133519Z
+DTSTAMP:20261208T143124Z
 DTSTART:20270123T083000Z
 DTEND:20270123T110000Z
 SUMMARY:Kinderbasar Kindergarten Heilig Geist
@@ -333,7 +378,7 @@ URL:https://www.mainwelle.de/veranstaltung/kinderbasar-kindergarten-heilig-
 END:VEVENT
 BEGIN:VEVENT
 UID:mainwelle-2533134@mainwelle.de
-DTSTAMP:20261207T133519Z
+DTSTAMP:20261208T143124Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270207
 SUMMARY:Theater des TSV Glashütten: "Modenschau im Ochsenstall"
@@ -346,8 +391,19 @@ URL:https://www.mainwelle.de/veranstaltung/theater-des-tsv-glashuetten-mode
  nschau-im-ochsenstall/
 END:VEVENT
 BEGIN:VEVENT
+UID:mainwelle-2592185@mainwelle.de
+DTSTAMP:20261208T143124Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270206
+SUMMARY:Weiberfasching in Mistelgau
+LOCATION:Sportheim SV Mistelgau\, Seitenbacher Str 5. Mistelgau
+DESCRIPTION:Zeit laut Veranstalter: 20 Uhr – 03 Uhr\nEintritt: Eintritt f
+ rei
+URL:https://www.mainwelle.de/veranstaltung/weiberfasching/
+END:VEVENT
+BEGIN:VEVENT
 UID:mainwelle-2580740@mainwelle.de
-DTSTAMP:20261207T133519Z
+DTSTAMP:20261208T143124Z
 DTSTART:20270212T183000Z
 DTEND:20270212T223000Z
 SUMMARY:Preisschafkopf Feuerwehr Lankendorf/Ützdorf
@@ -359,7 +415,7 @@ URL:https://www.mainwelle.de/veranstaltung/preisschafkopf-feuerwehr-lankend
 END:VEVENT
 BEGIN:VEVENT
 UID:mainwelle-2517501@mainwelle.de
-DTSTAMP:20261207T133519Z
+DTSTAMP:20261208T143124Z
 DTSTART:20270220T090000Z
 DTEND:20270220T120000Z
 SUMMARY:Tag der offenen Tür GGSD Bayreuth
@@ -376,7 +432,7 @@ URL:https://www.mainwelle.de/veranstaltung/tag-der-offenen-tuer-ggsd-bayreu
 END:VEVENT
 BEGIN:VEVENT
 UID:mainwelle-2517534@mainwelle.de
-DTSTAMP:20261207T133519Z
+DTSTAMP:20261208T143124Z
 DTSTART:20270424T080000Z
 DTEND:20270424T100000Z
 SUMMARY:Infotag am GGSD Bildunszentrum Bayreuth
@@ -394,7 +450,7 @@ URL:https://www.mainwelle.de/veranstaltung/infotag-am-ggsd-bildunszentrum-b
 END:VEVENT
 BEGIN:VEVENT
 UID:mainwelle-2583701@mainwelle.de
-DTSTAMP:20261207T133519Z
+DTSTAMP:20261208T143124Z
 DTSTART:20270626T170000Z
 DTEND:20270626T210000Z
 SUMMARY:Sommer Open Air Schloss Thurnau mit den New City Beats
@@ -408,5 +464,18 @@ DESCRIPTION:Zeit laut Veranstalter: 19:00 – 23:00\nEintritt: ab 29 Euro\n
  rdstehplatz: 29\,00 € VIP: 99\,00…
 URL:https://www.mainwelle.de/veranstaltung/sommer-open-air-schloss-thurnau-
  mit-den-new-city-beats/
+END:VEVENT
+BEGIN:VEVENT
+UID:mainwelle-2592182@mainwelle.de
+DTSTAMP:20261208T143124Z
+DTSTART:20270725T080000Z
+DTEND:20270725T190000Z
+SUMMARY:Pottensteiner Musikfest
+LOCATION:Pottenstein\, Altstadt
+DESCRIPTION:Zeit laut Veranstalter: 10:00 – 21:00\nEintritt: Eintritt fre
+ i\nBeim Pottensteiner Musikfest verwandelt sich die historischen Altstadt 
+ an diesem Tag in eine große Fußgängerzone. Kulinarische Köstlichkeiten
+  und ein buntes Kinderprogramm laden vor allem Familien ein!
+URL:https://www.mainwelle.de/veranstaltung/pottensteiner-musikfest/
 END:VEVENT
 END:VCALENDAR
