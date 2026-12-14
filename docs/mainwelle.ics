@@ -8,164 +8,8 @@ X-WR-TIMEZONE:Europe/Berlin
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:mainwelle-2585762@mainwelle.de
-DTSTAMP:20261213T175208Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261214
-SUMMARY:Klumpertaler Winterdorf
-LOCATION:Schüttersmühle Pottenstein
-DESCRIPTION:Mit dem Klumpertaler Winterdorf startet wieder der beliebte Wei
- hnachtsmarkt der Faust-Festspiele Pottenstein. An den beiden Adventswochen
- enden vom 4. bis 6. Dezember sowie vom 11. bis 13. Dezember 2026 verwandel
- t sich das Gelände an der Schüttersmühle in eine stimmungsvolle Winterw
- elt. Freitags öffnet der Markt jeweils ab 17 Uhr\, samstags und sonntags 
- bereits ab 13 Uhr. Inmitten…
-URL:https://www.mainwelle.de/veranstaltung/klumpertaler-winterdorf-oeffnet-
- seine-tore/
-END:VEVENT
-BEGIN:VEVENT
-UID:mainwelle-2591852@mainwelle.de
-DTSTAMP:20261213T175208Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261214
-SUMMARY:Romantischer Weihnachtsmarkt Bad Weißenstadt
-LOCATION:Kurpark Bad Weißenstadt\, Bayreuther Straße
-DESCRIPTION:Eintritt: Eintritt frei\nEin wunderschöner Weihnachtsmarkt mit
-  viel Lichterglanz im schönen Kurpark am See.
-URL:https://www.mainwelle.de/veranstaltung/romantischer-weihnachtsmarkt-bad
- -weissenstadt/
-END:VEVENT
-BEGIN:VEVENT
-UID:mainwelle-2597750@mainwelle.de
-DTSTAMP:20261213T175208Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261214
-SUMMARY:Warmensteinacher Weihnachtsmarkt
-LOCATION:Rathausplatz Warmensteinach\, Bahnhofstraße 100\, 95485 Warmenste
- inach
-DESCRIPTION:Samstag\, 12.12.2026 16Uhr: Eröffnung mit dem ersten Bürgerme
- ister Sebastian Zwenzner\, Christkind und Posaunenchor 17Uhr: Fackelwander
- ung für Kinder mit ihren Eltern 18Uhr: Nikolaus kommt 22Uhr: Ende Sonntag
- \, 13.12.2026 14Uhr: Beginn 16Uhr: Auftritt des Gospelchors „Colors of T
- rinity“ 17Uhr: Nikolaus kommt 20Uhr: Ende…
-URL:https://www.mainwelle.de/veranstaltung/warmensteinacher-weihnachtsmarkt
- /
-END:VEVENT
-BEGIN:VEVENT
-UID:mainwelle-2592998@mainwelle.de
-DTSTAMP:20261213T175208Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261214
-SUMMARY:Weihnachtsmarkt im Kurpark Bad Berneck
-LOCATION:Kurpark Bad Berneck\, An d. Ölschnitz 3\, 95460 Bad Berneck im Fi
- chtelgebirge
-DESCRIPTION:Es gibt eine kleine Änderung im Programm: Jana Florence vertri
- tt Marmalate am Samstag\, 12. Dezember 2026 von 19:00 Uhr bis 20:00 Uhr.
-URL:https://www.mainwelle.de/veranstaltung/weihnachtsmarkt-im-kurpark-bad-b
- erneck/
-END:VEVENT
-BEGIN:VEVENT
-UID:mainwelle-2590622@mainwelle.de
-DTSTAMP:20261213T175208Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261214
-SUMMARY:Ü40 Party Night in der Tanzbar Bayreuth
-LOCATION:Tanzbar Bayreuth\, Bernecker Str. 79
-DESCRIPTION:Zeit laut Veranstalter: 21:00 – 02:00\nEintritt: 5€ bis 7
- €\nErlebt eine unvergessliche Nacht mit den größten Hits der letzten 3
- 0 Jahre – von energiegeladenem Black & House bis zu einer extra Portion 
- DiscoFox! Hier kommt jeder Tanzfan auf seine Kosten.
-URL:https://www.mainwelle.de/veranstaltung/ue40-party-night-in-der-tanzbar-
- bayreuth/
-END:VEVENT
-BEGIN:VEVENT
-UID:mainwelle-2590586@mainwelle.de
-DTSTAMP:20261213T175208Z
-DTSTART:20261213T130000Z
-DTEND:20261213T150000Z
-SUMMARY:Adventstreff in Engelmannsreuth
-LOCATION:Feuerwehrhaus Engelmannsreuth\, Am Feuerwehrhaus\, 95473 Prebitz
-DESCRIPTION:Zeit laut Veranstalter: 14:00
-URL:https://www.mainwelle.de/veranstaltung/adventstreff-in-engelmannsreuth/
-END:VEVENT
-BEGIN:VEVENT
-UID:mainwelle-2592392@mainwelle.de
-DTSTAMP:20261213T175208Z
-DTSTART:20261213T130000Z
-DTEND:20261213T160000Z
-SUMMARY:Gemeinschaftsklettern der NaturFreunde Bayreuth
-LOCATION:Turnhalle Graf-Münster-Gymnasium\, Schützenpl. 12\, 95444 Bayreu
- th
-DESCRIPTION:Zeit laut Veranstalter: 14:00 – 17:00\nEintritt: Teilnahme ko
- stenlos\, Spenden erbeten\nAnfänger\, aber auch geübte Kletterer sind hi
- er sehr herzlich willkommen. Material kann ausgeliehen werden\, Trainer un
- d erfahrene Kletterer der NaturFreunde Bayreuth sind zur Unterstützung vo
- r Ort.
-URL:https://www.mainwelle.de/veranstaltung/gemeinschaftsklettern-der-naturf
- reunde-bayreuth/
-END:VEVENT
-BEGIN:VEVENT
-UID:mainwelle-2596667@mainwelle.de
-DTSTAMP:20261213T175208Z
-DTSTART:20261213T133000Z
-DTEND:20261213T153000Z
-SUMMARY:Lindenhardter Weihnacht
-LOCATION:Gemeindehaus\, Lindenhardt
-DESCRIPTION:Zeit laut Veranstalter: 14:30
-URL:https://www.mainwelle.de/veranstaltung/lindenhardter-weihnacht/
-END:VEVENT
-BEGIN:VEVENT
-UID:mainwelle-2473965@mainwelle.de
-DTSTAMP:20261213T175208Z
-DTSTART:20261213T150000Z
-DTEND:20261213T163000Z
-SUMMARY:Nemmersdorfer Weihnacht
-LOCATION:Pfarrkirche Nemmersdorf\, Kirchplatz\, Nemmersdorf\, 95497 Goldkro
- nach
-DESCRIPTION:Zeit laut Veranstalter: 16:00 – 17:30\nEintritt: Abendkasse 1
- 2 Euro\, Vorverkauf im Pfarramt 12 Euro\, Jugendliche bis 16 Jahre Eintrit
- t frei\nDie Nemmersdorfer Weihnacht unter der Leitung von Klaus Bauer best
- reiten in diesem Jahr die Kirchenlamitzer Turmbläser\, das Gesangstrio So
- Lo\, das Dudelsackduo Fichtelgebirge und der Männergesangverein Nemmersdo
- rf. Der Eintritt ist frei. Spenden gehen an die Kurier-Stiftung „Mensche
- n in Not“…
-URL:https://www.mainwelle.de/veranstaltung/nemmersdorfer-weihnacht/
-END:VEVENT
-BEGIN:VEVENT
-UID:mainwelle-2566533@mainwelle.de
-DTSTAMP:20261213T175208Z
-DTSTART:20261213T160000Z
-DTEND:20261213T180000Z
-SUMMARY:Weihnachtskonzert in Gesees
-LOCATION:Kirche St. Marien zum Gesees\, Am Kirchberg\, 95494 Gesees
-DESCRIPTION:Zeit laut Veranstalter: 17:00 – 19:00\nEintritt: 10\,00 €\n
- Der Singkreis Gesees veranstaltet unter der Leitung von Chordirektor Rüdi
- ger Bauriedel sein alljährlich stattfindendes Weihnachtskonzert in der Ki
- rche St. Marien zum Gesees. Das Programm beinhaltet sowohl volkstümliche 
- als auch moderne Advents- und Weihnachts-Chormusik\, teilweise mit Instrum
- entalbegleitung. Als weiteren Höhepunkt des Konzerts wird Kirchenmusikdir
- ektor a.D. Richard Lan an der Orgel Stücke von Robert Führer und Joh.
-URL:https://www.mainwelle.de/veranstaltung/weihnachtskonzert-in-gesees/
-END:VEVENT
-BEGIN:VEVENT
-UID:mainwelle-2580305@mainwelle.de
-DTSTAMP:20261213T175208Z
-DTSTART:20261213T170000Z
-DTEND:20261213T190000Z
-SUMMARY:Weihnachtskonzert in Kirchahorn
-LOCATION:St. Michael und Jakobus in Kirchahorn\, Kirchahorn 35\, 95491 Ahor
- ntal-Kirchahorn
-DESCRIPTION:Zeit laut Veranstalter: 18:00 – 20:00\nEintritt: Entritt frei
- \, um Spenden wird gebeten\nDer Gospelchor Little Light aus Glashütten un
- ter der Leitung von Andrea Doerfler veranstaltet ein Weihnachtskonzert unt
- er dem Motto „Ein Leuchten im Advent“. Für das leibliche Wohl ist bes
- tens gesorgt. Wir freuen uns über eine Spende für die Sanierung des Kirc
- hendaches. Gospelchor Little Light…
-URL:https://www.mainwelle.de/veranstaltung/weihnachtskonzert-in-kirchahorn/
-END:VEVENT
-BEGIN:VEVENT
 UID:mainwelle-2570702@mainwelle.de
-DTSTAMP:20261213T175208Z
+DTSTAMP:20261214T192600Z
 DTSTART:20261217T180000Z
 DTEND:20261217T200000Z
 SUMMARY:Weihnachtskonzert "TannenZauber" in St. Georgen
@@ -182,7 +26,7 @@ URL:https://www.mainwelle.de/veranstaltung/weihnachtskonzert-tannenzauber-i
 END:VEVENT
 BEGIN:VEVENT
 UID:mainwelle-2560365@mainwelle.de
-DTSTAMP:20261213T175208Z
+DTSTAMP:20261214T192600Z
 DTSTART:20261217T183000Z
 DTEND:20261217T210000Z
 SUMMARY:Semino Rossi - Feliz Navidad Tour 2026
@@ -200,7 +44,7 @@ URL:https://www.mainwelle.de/veranstaltung/semino-rossi-feliz-navidad-tour-
 END:VEVENT
 BEGIN:VEVENT
 UID:mainwelle-2557974@mainwelle.de
-DTSTAMP:20261213T175208Z
+DTSTAMP:20261214T192600Z
 DTSTART:20261218T164500Z
 DTEND:20261218T183000Z
 SUMMARY:Weihnachtsabend mit We ❤️ Music
@@ -214,7 +58,7 @@ URL:https://www.mainwelle.de/veranstaltung/weihnachtsabend-mit-we-%e2%9d%a4
 END:VEVENT
 BEGIN:VEVENT
 UID:mainwelle-2595518@mainwelle.de
-DTSTAMP:20261213T175208Z
+DTSTAMP:20261214T192600Z
 DTSTART:20261218T173000Z
 DTEND:20261218T183000Z
 SUMMARY:Fränkische Weihnacht in der Bayreuther Spitalkirche
@@ -231,7 +75,7 @@ URL:https://www.mainwelle.de/veranstaltung/fraenkische-weihnacht-in-der-bay
 END:VEVENT
 BEGIN:VEVENT
 UID:mainwelle-2600183@mainwelle.de
-DTSTAMP:20261213T175208Z
+DTSTAMP:20261214T192600Z
 DTSTART:20261218T183000Z
 DTEND:20261218T210000Z
 SUMMARY:Lieder auf Kanz: Hannes Wölfel und Stefan Haußner
@@ -248,7 +92,7 @@ URL:https://www.mainwelle.de/veranstaltung/lieder-auf-kanz-hannes-woelfel-u
 END:VEVENT
 BEGIN:VEVENT
 UID:mainwelle-2509371@mainwelle.de
-DTSTAMP:20261213T175208Z
+DTSTAMP:20261214T192600Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261221
 SUMMARY:Last-Minute Geschenk- und Weihnachtsmarkt im Gutshof Mengersdorf
@@ -265,7 +109,7 @@ URL:https://www.mainwelle.de/veranstaltung/last-minute-geschenk-und-weihnac
 END:VEVENT
 BEGIN:VEVENT
 UID:mainwelle-2582729@mainwelle.de
-DTSTAMP:20261213T175208Z
+DTSTAMP:20261214T192600Z
 DTSTART:20261219T150000Z
 DTEND:20261219T210000Z
 SUMMARY:Advent auf dem Herzogkeller
@@ -276,7 +120,7 @@ URL:https://www.mainwelle.de/veranstaltung/advent-auf-dem-herzogkeller-3/
 END:VEVENT
 BEGIN:VEVENT
 UID:mainwelle-2600612@mainwelle.de
-DTSTAMP:20261213T175208Z
+DTSTAMP:20261214T192600Z
 DTSTART:20261219T150000Z
 DTEND:20261219T161500Z
 SUMMARY:Musikalische Weihnachtsgeschichte in Pegnitz
@@ -294,7 +138,7 @@ URL:https://www.mainwelle.de/veranstaltung/musikalische-weihnachtsgeschicht
 END:VEVENT
 BEGIN:VEVENT
 UID:mainwelle-2580752@mainwelle.de
-DTSTAMP:20261213T175208Z
+DTSTAMP:20261214T192600Z
 DTSTART:20261219T160000Z
 DTEND:20261219T200000Z
 SUMMARY:Wintersonnwendfeuer in der Scherzenmühle
@@ -306,7 +150,7 @@ URL:https://www.mainwelle.de/veranstaltung/wintersonnwendfeuer-in-der-scher
 END:VEVENT
 BEGIN:VEVENT
 UID:mainwelle-2560770@mainwelle.de
-DTSTAMP:20261213T175208Z
+DTSTAMP:20261214T192600Z
 DTSTART:20261219T193000Z
 DTEND:20261219T223000Z
 SUMMARY:Live Musik mit "Play again Sam" in Gößweinstein
@@ -320,7 +164,7 @@ URL:https://www.mainwelle.de/veranstaltung/live-musik-mit-play-again-sam-in
 END:VEVENT
 BEGIN:VEVENT
 UID:mainwelle-2595521@mainwelle.de
-DTSTAMP:20261213T175208Z
+DTSTAMP:20261214T192600Z
 DTSTART:20261220T150000Z
 DTEND:20261220T160000Z
 SUMMARY:Fränkische Weihnacht in Hollfeld
@@ -337,7 +181,7 @@ URL:https://www.mainwelle.de/veranstaltung/fraenkische-weihnacht-in-hollfel
 END:VEVENT
 BEGIN:VEVENT
 UID:mainwelle-2593391@mainwelle.de
-DTSTAMP:20261213T175208Z
+DTSTAMP:20261214T192600Z
 DTSTART:20261227T140000Z
 DTEND:20261227T180000Z
 SUMMARY:Tanzen im Bayreuther Becher-Saal
@@ -355,7 +199,7 @@ URL:https://www.mainwelle.de/veranstaltung/tanzen-im-bayreuther-becher-saal
 END:VEVENT
 BEGIN:VEVENT
 UID:mainwelle-2589374@mainwelle.de
-DTSTAMP:20261213T175208Z
+DTSTAMP:20261214T192600Z
 DTSTART:20261227T180000Z
 DTEND:20261227T200000Z
 SUMMARY:Konzert zum Jahresausklang mit Hannes Wölfel
@@ -370,18 +214,18 @@ URL:https://www.mainwelle.de/veranstaltung/konzert-zum-jahresausklang-mit-h
 END:VEVENT
 BEGIN:VEVENT
 UID:mainwelle-2599136@mainwelle.de
-DTSTAMP:20261213T175208Z
+DTSTAMP:20261214T192600Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270102
 SUMMARY:ALPENSILVESTER
 LOCATION:Transmar Hotel Bindlach\, Bühlstraße 12\, 95463 Bindlach
 DESCRIPTION:Zeit laut Veranstalter: 19:00 – 02:00\nEintritt: € 115\,- p
- ro Person
+ ro Person\nTransmar Travel Hotel…
 URL:https://www.mainwelle.de/veranstaltung/alpensilvester/
 END:VEVENT
 BEGIN:VEVENT
 UID:mainwelle-2582933@mainwelle.de
-DTSTAMP:20261213T175208Z
+DTSTAMP:20261214T192600Z
 DTSTART:20270105T160000Z
 DTEND:20270105T230000Z
 SUMMARY:Stärk antrinken Bad Berneck
@@ -393,7 +237,7 @@ URL:https://www.mainwelle.de/veranstaltung/staerk-antrinken-bad-berneck/
 END:VEVENT
 BEGIN:VEVENT
 UID:mainwelle-2517498@mainwelle.de
-DTSTAMP:20261213T175208Z
+DTSTAMP:20261214T192600Z
 DTSTART:20270116T090000Z
 DTEND:20270116T110000Z
 SUMMARY:Infotag am GGSD Bildunszentrum Bayreuth
@@ -409,7 +253,7 @@ URL:https://www.mainwelle.de/veranstaltung/__trashed-29/
 END:VEVENT
 BEGIN:VEVENT
 UID:mainwelle-2574443@mainwelle.de
-DTSTAMP:20261213T175208Z
+DTSTAMP:20261214T192600Z
 DTSTART:20270117T090000Z
 DTEND:20270117T110000Z
 SUMMARY:Ganzjahresbasar St. Franziskus Kindergarten Pegnitz
@@ -421,7 +265,7 @@ URL:https://www.mainwelle.de/veranstaltung/ganzjahresbasar-st-franziskus-ki
 END:VEVENT
 BEGIN:VEVENT
 UID:mainwelle-2592176@mainwelle.de
-DTSTAMP:20261213T175208Z
+DTSTAMP:20261214T192600Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270125
 SUMMARY:Dorffasching im Sportheim SV Mistelgau
@@ -432,7 +276,7 @@ URL:https://www.mainwelle.de/veranstaltung/dorffasching-im-sportheim-sv-mis
 END:VEVENT
 BEGIN:VEVENT
 UID:mainwelle-2510307@mainwelle.de
-DTSTAMP:20261213T175208Z
+DTSTAMP:20261214T192600Z
 DTSTART:20270123T083000Z
 DTEND:20270123T110000Z
 SUMMARY:Kinderbasar Kindergarten Heilig Geist
@@ -444,7 +288,7 @@ URL:https://www.mainwelle.de/veranstaltung/kinderbasar-kindergarten-heilig-
 END:VEVENT
 BEGIN:VEVENT
 UID:mainwelle-2533134@mainwelle.de
-DTSTAMP:20261213T175208Z
+DTSTAMP:20261214T192600Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270207
 SUMMARY:Theater des TSV Glashütten: "Modenschau im Ochsenstall"
@@ -458,7 +302,7 @@ URL:https://www.mainwelle.de/veranstaltung/theater-des-tsv-glashuetten-mode
 END:VEVENT
 BEGIN:VEVENT
 UID:mainwelle-2592185@mainwelle.de
-DTSTAMP:20261213T175208Z
+DTSTAMP:20261214T192600Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270206
 SUMMARY:Weiberfasching in Mistelgau
@@ -469,7 +313,7 @@ URL:https://www.mainwelle.de/veranstaltung/weiberfasching/
 END:VEVENT
 BEGIN:VEVENT
 UID:mainwelle-2592173@mainwelle.de
-DTSTAMP:20261213T175208Z
+DTSTAMP:20261214T192600Z
 DTSTART:20270209T130000Z
 DTEND:20270209T150000Z
 SUMMARY:Pottensteiner Gaudiwurm
@@ -482,7 +326,7 @@ URL:https://www.mainwelle.de/veranstaltung/pottensteiner-gaudiwurm/
 END:VEVENT
 BEGIN:VEVENT
 UID:mainwelle-2580740@mainwelle.de
-DTSTAMP:20261213T175208Z
+DTSTAMP:20261214T192600Z
 DTSTART:20270212T183000Z
 DTEND:20270212T223000Z
 SUMMARY:Preisschafkopf Feuerwehr Lankendorf/Ützdorf
@@ -494,7 +338,7 @@ URL:https://www.mainwelle.de/veranstaltung/preisschafkopf-feuerwehr-lankend
 END:VEVENT
 BEGIN:VEVENT
 UID:mainwelle-2517501@mainwelle.de
-DTSTAMP:20261213T175208Z
+DTSTAMP:20261214T192600Z
 DTSTART:20270220T090000Z
 DTEND:20270220T120000Z
 SUMMARY:Tag der offenen Tür GGSD Bayreuth
@@ -511,7 +355,7 @@ URL:https://www.mainwelle.de/veranstaltung/tag-der-offenen-tuer-ggsd-bayreu
 END:VEVENT
 BEGIN:VEVENT
 UID:mainwelle-2517534@mainwelle.de
-DTSTAMP:20261213T175208Z
+DTSTAMP:20261214T192600Z
 DTSTART:20270424T080000Z
 DTEND:20270424T100000Z
 SUMMARY:Infotag am GGSD Bildunszentrum Bayreuth
@@ -529,7 +373,7 @@ URL:https://www.mainwelle.de/veranstaltung/infotag-am-ggsd-bildunszentrum-b
 END:VEVENT
 BEGIN:VEVENT
 UID:mainwelle-2583701@mainwelle.de
-DTSTAMP:20261213T175208Z
+DTSTAMP:20261214T192600Z
 DTSTART:20270626T170000Z
 DTEND:20270626T210000Z
 SUMMARY:Sommer Open Air Schloss Thurnau mit den New City Beats
@@ -546,7 +390,7 @@ URL:https://www.mainwelle.de/veranstaltung/sommer-open-air-schloss-thurnau-
 END:VEVENT
 BEGIN:VEVENT
 UID:mainwelle-2592182@mainwelle.de
-DTSTAMP:20261213T175208Z
+DTSTAMP:20261214T192600Z
 DTSTART:20270725T080000Z
 DTEND:20270725T190000Z
 SUMMARY:Pottensteiner Musikfest
