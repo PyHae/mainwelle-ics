@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:mainwelle-2593391@mainwelle.de
-DTSTAMP:20261221T104151Z
+DTSTAMP:20261223T101145Z
 DTSTART:20261227T140000Z
 DTEND:20261227T180000Z
 SUMMARY:Tanzen im Bayreuther Becher-Saal
@@ -27,7 +27,7 @@ URL:https://www.mainwelle.de/veranstaltung/tanzen-im-bayreuther-becher-saal
 END:VEVENT
 BEGIN:VEVENT
 UID:mainwelle-2589374@mainwelle.de
-DTSTAMP:20261221T104151Z
+DTSTAMP:20261223T101145Z
 DTSTART:20261227T180000Z
 DTEND:20261227T200000Z
 SUMMARY:Konzert zum Jahresausklang mit Hannes Wölfel
@@ -41,8 +41,19 @@ URL:https://www.mainwelle.de/veranstaltung/konzert-zum-jahresausklang-mit-h
  annes-woelfel/
 END:VEVENT
 BEGIN:VEVENT
+UID:mainwelle-2617814@mainwelle.de
+DTSTAMP:20261223T101145Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20270101
+SUMMARY:Feuerwerkverkauf Bayreuth
+LOCATION:Kfz Gramaglia Bayreuth\, Dieselstraße 1\, 95448 Bayreuth
+DESCRIPTION:Zeit laut Veranstalter: 13:00 – 20:00\nEintritt: Eintritt fre
+ i
+URL:https://www.mainwelle.de/veranstaltung/feuerwerkverkauf-bayreuth/
+END:VEVENT
+BEGIN:VEVENT
 UID:mainwelle-2599136@mainwelle.de
-DTSTAMP:20261221T104151Z
+DTSTAMP:20261223T101145Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270102
 SUMMARY:ALPENSILVESTER
@@ -53,7 +64,7 @@ URL:https://www.mainwelle.de/veranstaltung/alpensilvester/
 END:VEVENT
 BEGIN:VEVENT
 UID:mainwelle-2582933@mainwelle.de
-DTSTAMP:20261221T104151Z
+DTSTAMP:20261223T101145Z
 DTSTART:20270105T160000Z
 DTEND:20270105T230000Z
 SUMMARY:Stärk antrinken Bad Berneck
@@ -65,7 +76,7 @@ URL:https://www.mainwelle.de/veranstaltung/staerk-antrinken-bad-berneck/
 END:VEVENT
 BEGIN:VEVENT
 UID:mainwelle-2517498@mainwelle.de
-DTSTAMP:20261221T104151Z
+DTSTAMP:20261223T101145Z
 DTSTART:20270116T090000Z
 DTEND:20270116T110000Z
 SUMMARY:Infotag am GGSD Bildunszentrum Bayreuth
@@ -81,7 +92,7 @@ URL:https://www.mainwelle.de/veranstaltung/__trashed-29/
 END:VEVENT
 BEGIN:VEVENT
 UID:mainwelle-2574443@mainwelle.de
-DTSTAMP:20261221T104151Z
+DTSTAMP:20261223T101145Z
 DTSTART:20270117T090000Z
 DTEND:20270117T110000Z
 SUMMARY:Ganzjahresbasar St. Franziskus Kindergarten Pegnitz
@@ -93,7 +104,7 @@ URL:https://www.mainwelle.de/veranstaltung/ganzjahresbasar-st-franziskus-ki
 END:VEVENT
 BEGIN:VEVENT
 UID:mainwelle-2592176@mainwelle.de
-DTSTAMP:20261221T104151Z
+DTSTAMP:20261223T101145Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270125
 SUMMARY:Dorffasching im Sportheim SV Mistelgau
@@ -104,7 +115,7 @@ URL:https://www.mainwelle.de/veranstaltung/dorffasching-im-sportheim-sv-mis
 END:VEVENT
 BEGIN:VEVENT
 UID:mainwelle-2510307@mainwelle.de
-DTSTAMP:20261221T104151Z
+DTSTAMP:20261223T101145Z
 DTSTART:20270123T083000Z
 DTEND:20270123T110000Z
 SUMMARY:Kinderbasar Kindergarten Heilig Geist
@@ -116,7 +127,7 @@ URL:https://www.mainwelle.de/veranstaltung/kinderbasar-kindergarten-heilig-
 END:VEVENT
 BEGIN:VEVENT
 UID:mainwelle-2533134@mainwelle.de
-DTSTAMP:20261221T104151Z
+DTSTAMP:20261223T101145Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270207
 SUMMARY:Theater des TSV Glashütten: "Modenschau im Ochsenstall"
@@ -130,7 +141,7 @@ URL:https://www.mainwelle.de/veranstaltung/theater-des-tsv-glashuetten-mode
 END:VEVENT
 BEGIN:VEVENT
 UID:mainwelle-2592185@mainwelle.de
-DTSTAMP:20261221T104151Z
+DTSTAMP:20261223T101145Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270206
 SUMMARY:Weiberfasching in Mistelgau
@@ -141,7 +152,7 @@ URL:https://www.mainwelle.de/veranstaltung/weiberfasching/
 END:VEVENT
 BEGIN:VEVENT
 UID:mainwelle-2592173@mainwelle.de
-DTSTAMP:20261221T104151Z
+DTSTAMP:20261223T101145Z
 DTSTART:20270209T130000Z
 DTEND:20270209T150000Z
 SUMMARY:Pottensteiner Gaudiwurm
@@ -154,7 +165,7 @@ URL:https://www.mainwelle.de/veranstaltung/pottensteiner-gaudiwurm/
 END:VEVENT
 BEGIN:VEVENT
 UID:mainwelle-2580740@mainwelle.de
-DTSTAMP:20261221T104151Z
+DTSTAMP:20261223T101145Z
 DTSTART:20270212T183000Z
 DTEND:20270212T223000Z
 SUMMARY:Preisschafkopf Feuerwehr Lankendorf/Ützdorf
@@ -166,7 +177,7 @@ URL:https://www.mainwelle.de/veranstaltung/preisschafkopf-feuerwehr-lankend
 END:VEVENT
 BEGIN:VEVENT
 UID:mainwelle-2517501@mainwelle.de
-DTSTAMP:20261221T104151Z
+DTSTAMP:20261223T101145Z
 DTSTART:20270220T090000Z
 DTEND:20270220T120000Z
 SUMMARY:Tag der offenen Tür GGSD Bayreuth
@@ -183,7 +194,7 @@ URL:https://www.mainwelle.de/veranstaltung/tag-der-offenen-tuer-ggsd-bayreu
 END:VEVENT
 BEGIN:VEVENT
 UID:mainwelle-2594093@mainwelle.de
-DTSTAMP:20261221T104151Z
+DTSTAMP:20261223T101145Z
 DTSTART:20270227T200000Z
 DTEND:20270228T020000Z
 SUMMARY:Lawinenpferdgaudi LJG Görschnitz
@@ -196,7 +207,7 @@ URL:https://www.mainwelle.de/veranstaltung/lawinenpferdgaudi-ljg-goerschnit
 END:VEVENT
 BEGIN:VEVENT
 UID:mainwelle-2517534@mainwelle.de
-DTSTAMP:20261221T104151Z
+DTSTAMP:20261223T101145Z
 DTSTART:20270424T080000Z
 DTEND:20270424T100000Z
 SUMMARY:Infotag am GGSD Bildunszentrum Bayreuth
@@ -214,7 +225,7 @@ URL:https://www.mainwelle.de/veranstaltung/infotag-am-ggsd-bildunszentrum-b
 END:VEVENT
 BEGIN:VEVENT
 UID:mainwelle-2583701@mainwelle.de
-DTSTAMP:20261221T104151Z
+DTSTAMP:20261223T101145Z
 DTSTART:20270626T170000Z
 DTEND:20270626T210000Z
 SUMMARY:Sommer Open Air Schloss Thurnau mit den New City Beats
@@ -231,7 +242,7 @@ URL:https://www.mainwelle.de/veranstaltung/sommer-open-air-schloss-thurnau-
 END:VEVENT
 BEGIN:VEVENT
 UID:mainwelle-2595785@mainwelle.de
-DTSTAMP:20261221T104151Z
+DTSTAMP:20261223T101145Z
 DTSTART;VALUE=DATE:20270723
 DTEND;VALUE=DATE:20270726
 SUMMARY:HOWDY - Family Country Festival
@@ -248,7 +259,7 @@ URL:https://www.mainwelle.de/veranstaltung/howdy-family-country-festival/
 END:VEVENT
 BEGIN:VEVENT
 UID:mainwelle-2592182@mainwelle.de
-DTSTAMP:20261221T104151Z
+DTSTAMP:20261223T101145Z
 DTSTART:20270725T080000Z
 DTEND:20270725T190000Z
 SUMMARY:Pottensteiner Musikfest
