@@ -8,8 +8,42 @@ X-WR-TIMEZONE:Europe/Berlin
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:mainwelle-2614568@mainwelle.de
+DTSTAMP:20261224T102816Z
+DTSTART:20261226T160000Z
+DTEND:20261226T190000Z
+SUMMARY:Waldweihnacht der FF Neubau
+LOCATION:Fichtelsee 1
+DESCRIPTION:Zeit laut Veranstalter: 17:00 – 20:00\nEintritt: Eintritt fre
+ i\nFreiwillige Feuerwehr Neubau Lassen Sie sich wieder am zweiten Weihnach
+ tsfeiertag von uns verzaubern. In romantischer Weihnachtsatmosphäre genie
+ ßen Sie ein paar besinnliche Stunden mit uns. Programm: ab 13:00 Uhr: Gl
+ ühwein- und Bratwurstverkauf für alle Spaziergänger und Winterwanderer 
+ ab 17:00 Uhr: Abendprogramm mit dem Christkind und dem Nikolaus\, begleite
+ t durch ihre Engelchen. Weihnachtliche\, musikalische Untermalung durch di
+ e…
+URL:https://www.mainwelle.de/veranstaltung/waldweihnacht-der-ff-neubau/
+END:VEVENT
+BEGIN:VEVENT
+UID:mainwelle-2617172@mainwelle.de
+DTSTAMP:20261224T102816Z
+DTSTART:20261227T130000Z
+DTEND:20261227T210000Z
+SUMMARY:Laibacher Glühweinplausch
+LOCATION:Carport\, Bayreuther Straße 40\, 95469 Speichersdorf OT Kirchenla
+ ibach
+DESCRIPTION:Zeit laut Veranstalter: 14:00 – 22:00\nEintritt: Eintritt fre
+ i\nFeuerwehr Kirchenlaibach Hallo zusammen\, am 27.12.2026 ab 14 Uhr laden
+  wir euch zum Laibacher Glühweinplausch ein! 🎄☕ Wer nach den Weihnac
+ htsfeiertagen mal raus möchte\, ist bei uns herzlich willkommen. Ihr find
+ et unser Glühweinhäuschen in der Bayreuther Straße 40\, gegenüber vom 
+ Feuerwehrhaus Kirchenlaibach. Es gibt Glühwein\, Kinderpunsch und Kaltget
+ ränke. Schaut vorbei und verbringt ein paar gemütliche…
+URL:https://www.mainwelle.de/veranstaltung/laibacher-gluehweinplausch/
+END:VEVENT
+BEGIN:VEVENT
 UID:mainwelle-2593391@mainwelle.de
-DTSTAMP:20261223T101145Z
+DTSTAMP:20261224T102816Z
 DTSTART:20261227T140000Z
 DTEND:20261227T180000Z
 SUMMARY:Tanzen im Bayreuther Becher-Saal
@@ -27,7 +61,7 @@ URL:https://www.mainwelle.de/veranstaltung/tanzen-im-bayreuther-becher-saal
 END:VEVENT
 BEGIN:VEVENT
 UID:mainwelle-2589374@mainwelle.de
-DTSTAMP:20261223T101145Z
+DTSTAMP:20261224T102816Z
 DTSTART:20261227T180000Z
 DTEND:20261227T200000Z
 SUMMARY:Konzert zum Jahresausklang mit Hannes Wölfel
@@ -42,7 +76,7 @@ URL:https://www.mainwelle.de/veranstaltung/konzert-zum-jahresausklang-mit-h
 END:VEVENT
 BEGIN:VEVENT
 UID:mainwelle-2617814@mainwelle.de
-DTSTAMP:20261223T101145Z
+DTSTAMP:20261224T102816Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20270101
 SUMMARY:Feuerwerkverkauf Bayreuth
@@ -53,7 +87,7 @@ URL:https://www.mainwelle.de/veranstaltung/feuerwerkverkauf-bayreuth/
 END:VEVENT
 BEGIN:VEVENT
 UID:mainwelle-2599136@mainwelle.de
-DTSTAMP:20261223T101145Z
+DTSTAMP:20261224T102816Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270102
 SUMMARY:ALPENSILVESTER
@@ -64,7 +98,7 @@ URL:https://www.mainwelle.de/veranstaltung/alpensilvester/
 END:VEVENT
 BEGIN:VEVENT
 UID:mainwelle-2582933@mainwelle.de
-DTSTAMP:20261223T101145Z
+DTSTAMP:20261224T102816Z
 DTSTART:20270105T160000Z
 DTEND:20270105T230000Z
 SUMMARY:Stärk antrinken Bad Berneck
@@ -75,8 +109,23 @@ DESCRIPTION:Zeit laut Veranstalter: 17:00 – 24:00\nEintritt: Eintritt fre
 URL:https://www.mainwelle.de/veranstaltung/staerk-antrinken-bad-berneck/
 END:VEVENT
 BEGIN:VEVENT
+UID:mainwelle-2620505@mainwelle.de
+DTSTAMP:20261224T102816Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270110
+SUMMARY:Grenzgängerparty in Vorbach
+LOCATION:Gemeindezentrum Vorbach\, Hauptstraße 13\, 95519 Vorbach
+DESCRIPTION:Zeit laut Veranstalter: 21:00 – 04:00\nEintritt: 6 Euro\nKJLB
+  Vorbach 🎉 Die Grenzgängerparty geht in die 7. Runde! 🎉 Am Freitag\
+ , den 8. Januar 2027\, wird das Gemeindezentrum Vorbach wieder zum legend
+ ären Treffpunkt zwischen der Oberpfalz und Oberfranken! Ab 21:00 Uhr hei
+ ßt es unter dem Motto „Après-Ski – Reiß‘ die Hütte ab!“ wieder
+  gemeinsam eskalieren bis in die frühen Morgenstunden. 🔊 Auf die…
+URL:https://www.mainwelle.de/veranstaltung/grenzgaengerparty-in-vorbach/
+END:VEVENT
+BEGIN:VEVENT
 UID:mainwelle-2517498@mainwelle.de
-DTSTAMP:20261223T101145Z
+DTSTAMP:20261224T102816Z
 DTSTART:20270116T090000Z
 DTEND:20270116T110000Z
 SUMMARY:Infotag am GGSD Bildunszentrum Bayreuth
@@ -92,7 +141,7 @@ URL:https://www.mainwelle.de/veranstaltung/__trashed-29/
 END:VEVENT
 BEGIN:VEVENT
 UID:mainwelle-2574443@mainwelle.de
-DTSTAMP:20261223T101145Z
+DTSTAMP:20261224T102816Z
 DTSTART:20270117T090000Z
 DTEND:20270117T110000Z
 SUMMARY:Ganzjahresbasar St. Franziskus Kindergarten Pegnitz
@@ -104,7 +153,7 @@ URL:https://www.mainwelle.de/veranstaltung/ganzjahresbasar-st-franziskus-ki
 END:VEVENT
 BEGIN:VEVENT
 UID:mainwelle-2592176@mainwelle.de
-DTSTAMP:20261223T101145Z
+DTSTAMP:20261224T102816Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270125
 SUMMARY:Dorffasching im Sportheim SV Mistelgau
@@ -115,7 +164,7 @@ URL:https://www.mainwelle.de/veranstaltung/dorffasching-im-sportheim-sv-mis
 END:VEVENT
 BEGIN:VEVENT
 UID:mainwelle-2510307@mainwelle.de
-DTSTAMP:20261223T101145Z
+DTSTAMP:20261224T102816Z
 DTSTART:20270123T083000Z
 DTEND:20270123T110000Z
 SUMMARY:Kinderbasar Kindergarten Heilig Geist
@@ -127,7 +176,7 @@ URL:https://www.mainwelle.de/veranstaltung/kinderbasar-kindergarten-heilig-
 END:VEVENT
 BEGIN:VEVENT
 UID:mainwelle-2533134@mainwelle.de
-DTSTAMP:20261223T101145Z
+DTSTAMP:20261224T102816Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270207
 SUMMARY:Theater des TSV Glashütten: "Modenschau im Ochsenstall"
@@ -141,7 +190,7 @@ URL:https://www.mainwelle.de/veranstaltung/theater-des-tsv-glashuetten-mode
 END:VEVENT
 BEGIN:VEVENT
 UID:mainwelle-2592185@mainwelle.de
-DTSTAMP:20261223T101145Z
+DTSTAMP:20261224T102816Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270206
 SUMMARY:Weiberfasching in Mistelgau
@@ -152,7 +201,7 @@ URL:https://www.mainwelle.de/veranstaltung/weiberfasching/
 END:VEVENT
 BEGIN:VEVENT
 UID:mainwelle-2592173@mainwelle.de
-DTSTAMP:20261223T101145Z
+DTSTAMP:20261224T102816Z
 DTSTART:20270209T130000Z
 DTEND:20270209T150000Z
 SUMMARY:Pottensteiner Gaudiwurm
@@ -164,20 +213,8 @@ DESCRIPTION:Zeit laut Veranstalter: 14:00 – 16:00\nEintritt: Eintritt fre
 URL:https://www.mainwelle.de/veranstaltung/pottensteiner-gaudiwurm/
 END:VEVENT
 BEGIN:VEVENT
-UID:mainwelle-2580740@mainwelle.de
-DTSTAMP:20261223T101145Z
-DTSTART:20270212T183000Z
-DTEND:20270212T223000Z
-SUMMARY:Preisschafkopf Feuerwehr Lankendorf/Ützdorf
-LOCATION:Gasthaus Pensenhof\, Lankendorf 9\, 95466 Weidenberg
-DESCRIPTION:Zeit laut Veranstalter: 19:30 – 23:30\nEintritt: Startgebühr
-  10€
-URL:https://www.mainwelle.de/veranstaltung/preisschafkopf-feuerwehr-lankend
- orf-uetzdorf/
-END:VEVENT
-BEGIN:VEVENT
 UID:mainwelle-2517501@mainwelle.de
-DTSTAMP:20261223T101145Z
+DTSTAMP:20261224T102816Z
 DTSTART:20270220T090000Z
 DTEND:20270220T120000Z
 SUMMARY:Tag der offenen Tür GGSD Bayreuth
@@ -194,7 +231,7 @@ URL:https://www.mainwelle.de/veranstaltung/tag-der-offenen-tuer-ggsd-bayreu
 END:VEVENT
 BEGIN:VEVENT
 UID:mainwelle-2594093@mainwelle.de
-DTSTAMP:20261223T101145Z
+DTSTAMP:20261224T102816Z
 DTSTART:20270227T200000Z
 DTEND:20270228T020000Z
 SUMMARY:Lawinenpferdgaudi LJG Görschnitz
@@ -207,7 +244,7 @@ URL:https://www.mainwelle.de/veranstaltung/lawinenpferdgaudi-ljg-goerschnit
 END:VEVENT
 BEGIN:VEVENT
 UID:mainwelle-2517534@mainwelle.de
-DTSTAMP:20261223T101145Z
+DTSTAMP:20261224T102816Z
 DTSTART:20270424T080000Z
 DTEND:20270424T100000Z
 SUMMARY:Infotag am GGSD Bildunszentrum Bayreuth
@@ -225,7 +262,7 @@ URL:https://www.mainwelle.de/veranstaltung/infotag-am-ggsd-bildunszentrum-b
 END:VEVENT
 BEGIN:VEVENT
 UID:mainwelle-2583701@mainwelle.de
-DTSTAMP:20261223T101145Z
+DTSTAMP:20261224T102816Z
 DTSTART:20270626T170000Z
 DTEND:20270626T210000Z
 SUMMARY:Sommer Open Air Schloss Thurnau mit den New City Beats
@@ -242,7 +279,7 @@ URL:https://www.mainwelle.de/veranstaltung/sommer-open-air-schloss-thurnau-
 END:VEVENT
 BEGIN:VEVENT
 UID:mainwelle-2595785@mainwelle.de
-DTSTAMP:20261223T101145Z
+DTSTAMP:20261224T102816Z
 DTSTART;VALUE=DATE:20270723
 DTEND;VALUE=DATE:20270726
 SUMMARY:HOWDY - Family Country Festival
@@ -259,7 +296,7 @@ URL:https://www.mainwelle.de/veranstaltung/howdy-family-country-festival/
 END:VEVENT
 BEGIN:VEVENT
 UID:mainwelle-2592182@mainwelle.de
-DTSTAMP:20261223T101145Z
+DTSTAMP:20261224T102816Z
 DTSTART:20270725T080000Z
 DTEND:20270725T190000Z
 SUMMARY:Pottensteiner Musikfest
